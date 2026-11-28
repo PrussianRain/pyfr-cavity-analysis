@@ -1,0 +1,14 @@
+name: pyfr-cavity-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy>=1.24
+  - scipy>=1.10
+  - matplotlib>=3.6
+  - h5py>=3.8
+  - pillow>=9.0
+  - pip
+  - pip:
+      - python-docx>=1.0
+      - meshio>=5.0

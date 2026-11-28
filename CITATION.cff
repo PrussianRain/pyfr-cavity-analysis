@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the papers listed in docs/ACKNOWLEDGMENTS.md."
+title: "PyFR Cavity Analysis: deep-cavity aeroacoustic analysis toolkit"
+version: 0.1.0
+date-released: "2026-11-27"
+license: MIT
+authors:
+  - name: "PyFR Cavity Analysis Contributors"
+abstract: >-
+  A source-first toolkit for deep-cavity aeroacoustic analysis. It includes
+  PyFR iLES post-processing (slice, probe, wall pressure, MPT, Howe, Alpha,
+  Doak three-mode decomposition, integrated Suite) and a low-order two-port
+  delayed model for frequency pulling and mode competition.
+keywords:
+  - aeroacoustics
+  - deep cavity
+  - Rossiter modes
+  - PyFR
+  - iLES
+  - low-order model
+  - Howe acoustic analogy
+repository-code: "https://github.com/your-org/pyfr-cavity-analysis"

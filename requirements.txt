@@ -1,0 +1,13 @@
+# Core analysis dependencies (tested with Python 3.12 on Windows 11)
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+h5py>=3.8
+Pillow>=9.0
+python-docx>=1.0
+meshio>=5.0
+
+# Optional / not required by the analysis GUIs:
+# - pyfr: only for wall/plugin/wallsource.py, which runs inside a PyFR
+#   installation.  Install PyFR following its own documentation.
+# - tkinter: part of the CPython Windows installer; on Linux use python3-tk.

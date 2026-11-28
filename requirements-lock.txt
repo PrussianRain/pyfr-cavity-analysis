@@ -1,0 +1,8 @@
+# Exact versions used for the v0.1.0 release tests (Python 3.12.0, Windows 11)
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.0
+h5py==3.16.0
+Pillow==12.2.0
+python-docx==1.2.0
+meshio==5.3.5
